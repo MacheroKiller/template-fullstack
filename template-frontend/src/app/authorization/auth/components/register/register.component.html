@@ -1,0 +1,70 @@
+<form [formGroup]="form" class="container">
+  <mat-form-field class="flex-1">
+    <mat-icon matPrefix>person</mat-icon>
+    <mat-label>Username</mat-label>
+    <input
+      matInput
+      placeholder="Type username"
+      formControlName="username"
+      type="text"
+    />
+    <mat-error *ngIf="getError('username')">
+      {{ getError("username") }}
+    </mat-error>
+  </mat-form-field>
+  <mat-form-field class="flex-1">
+    <mat-icon matPrefix>mail</mat-icon>
+    <mat-label>Email</mat-label>
+    <input
+      matInput
+      placeholder="Type email"
+      formControlName="email"
+      type="email"
+    />
+    <mat-error *ngIf="getError('email')">
+      {{ getError("email") }}
+    </mat-error>
+  </mat-form-field>
+  <mat-form-field class="flex-1">
+    <mat-icon matPrefix>lock</mat-icon>
+    <mat-label>Password</mat-label>
+    <input
+      matInput
+      placeholder="Type password"
+      formControlName="password"
+      type="password"
+      [type]="hidePassword ? 'password' : 'text'"
+    />
+    <button mat-icon-button matSuffix (click)="hidePassword = !hidePassword">
+      <mat-icon>{{ hidePassword ? "visibility_off" : "visibility" }}</mat-icon>
+    </button>
+    <mat-error *ngIf="getError('password')">
+      {{ getError("password") }}
+    </mat-error>
+  </mat-form-field>
+  <mat-form-field class="flex-1">
+    <mat-icon matPrefix>lock</mat-icon>
+    <mat-label>Confirm password</mat-label>
+    <input
+      matInput
+      placeholder="Confirm password"
+      formControlName="confirmPassword"
+      [type]="hideConfirmPassword ? 'password' : 'text'"
+    />
+    <button
+      mat-icon-button
+      matSuffix
+      (click)="hideConfirmPassword = !hideConfirmPassword"
+    >
+      <mat-icon>{{
+        hideConfirmPassword ? "visibility_off" : "visibility"
+      }}</mat-icon>
+    </button>
+    <mat-error *ngIf="getError('confirmPassword')">
+      {{ getError("confirmPassword") }}
+    </mat-error>
+  </mat-form-field>
+</form>
+<div class="button-style">
+  <button mat-stroked-button type="submit" (click)="signUp()">Sign up</button>
+</div>

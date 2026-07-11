@@ -1,0 +1,28 @@
+@mixin generic-container($direction: column, $gap: 16px, $padding: 32px) {
+  display: flex;
+  flex-direction: $direction;
+  gap: $gap;
+  padding: $padding;
+}
+
+// Container
+
+.container {
+  @include generic-container($direction: row, $padding: 0);
+  .content {
+    @include generic-container($direction: column, $padding: 16px);
+    flex: 1;
+    cursor: pointer;
+    border-radius: 16px;
+    &:hover {
+      transform: scale(1.05);
+      transition: 0.1s;
+    }
+  }
+}
+
+.text {
+  @include generic-container($gap: 8px, $padding: 0);
+  font-size: 1.25rem;
+  color: var(--color-text-on-dark);
+}

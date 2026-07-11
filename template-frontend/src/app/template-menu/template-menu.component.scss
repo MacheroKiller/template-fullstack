@@ -1,0 +1,69 @@
+@use "../../styles.scss";
+
+.container {
+  @include styles.generic-container($gap: 32px, $padding: 0px);
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  .title-content {
+    font-size: 1.5rem;
+    color: rgb(130, 210, 90);
+    font-weight: bold;
+  }
+  .menu-content {
+    @include styles.generic-container($direction: row, $padding: 0px);
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.menu-style {
+  @include styles.generic-container($direction: row);
+  position: relative;
+  font-size: 2rem;
+  align-items: center;
+  color: rgb(190, 190, 190);
+  &:hover {
+    color: var(--color-text-on-dark);
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    height: 5px;
+    width: 0;
+    background-color: rgb(60, 150, 100);
+    transition: 0.5s;
+  }
+
+  &::after {
+    left: 0;
+    bottom: 0;
+  }
+
+  &::before {
+    right: 0;
+    top: 0;
+  }
+
+  &:hover::after,
+  &:hover::before {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 970px) {
+  .container {
+    .menu-content {
+      flex-direction: column;
+      width: 100%;
+    }
+  }
+}
+
+.icon-menu-style {
+  font-size: 2rem;
+  width: 30px;
+  height: 30px;
+}

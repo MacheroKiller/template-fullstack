@@ -1,0 +1,45 @@
+<div class="header-style">
+  <!-- Top header -->
+  <div class="top-header-style">
+    <span>E-COMMERCE</span>
+    <div class="search-box">
+      <mat-icon style="color: #94a3b8">search</mat-icon>
+      <input
+        class="search-input"
+        matInput
+        [formControl]="inputControl"
+        [placeholder]="currentPlaceholder"
+        type="text"
+      />
+    </div>
+    <div>
+      <span>ICON 1</span>
+      <span>ICON 2</span>
+    </div>
+  </div>
+  <!-- Sub header-->
+  <div class="sub-header-style">
+    @for (button of buttonHeaderList; track $index) {
+    <button class="unstyled-button sub-btn-style">{{ button.name }}</button>
+    }
+  </div>
+</div>
+<!-- BODY -->
+<div class="body-style">
+  <div class="top-body-style">
+    <span style="font-size: 3rem">Curated Tech Picks</span>
+    <span style="font-size: 1.5rem; width: 50%; align-self: center"
+      >Discover expertly chosen tech products that combine innovation and
+      performance. Each item is selected for its reliability, design, and
+      long-term value.</span
+    >
+    <button class="top-body-btn-style" type="button" (click)="scrollEvent()">
+      Explore collection
+    </button>
+  </div>
+  <div class="mid-body-style" #target>
+    @for (item of [1,2,3,4,5,6]; track $index) {
+    <app-generic-card></app-generic-card>
+    }
+  </div>
+</div>

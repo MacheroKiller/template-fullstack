@@ -1,0 +1,70 @@
+/* You can add global styles to this file, and also import other style files */
+@mixin generic-container($direction: column, $gap: 16px, $padding: 32px) {
+  display: flex;
+  flex-direction: $direction;
+  gap: $gap;
+  padding: $padding;
+}
+
+:root {
+  /* === Base Colors === */
+  --color-main-background: rgb(15, 23, 42); /* Main background */
+  --color-secondary-background: rgb(30, 41, 59);
+  --color-tertiary-background: rgb(80, 50, 120);
+  /* Secondary elements and cards */
+  --color-border-divider: rgb(51, 65, 85); /* Borders and dividers */
+  --color-neutral-element: rgb(100, 116, 139); /* Neutral UI elements */
+  --color-tertiary-text: rgb(
+    148,
+    163,
+    184
+  ); /* Tertiary text and placeholders */
+  --color-secondary-text: rgb(203, 213, 225); /* Secondary text */
+  --color-primary-text: rgb(241, 245, 249); /* Primary text (soft white) */
+
+  /* === Accent Colors === */
+  --color-primary-button: rgb(79, 70, 229); /* Primary buttons */
+  --color-primary-button-hover: rgb(
+    67,
+    56,
+    202
+  ); /* Primary button hover state */
+  --color-focus-state: rgb(99, 102, 241); /* Focus indicators */
+  --color-active-border: rgb(129, 140, 248); /* Active element borders */
+  --color-subtle-hover: rgb(165, 180, 252); /* Subtle hover effects */
+
+  /* === Gradient & Accent Alternatives === */
+  --color-dark-gradient: rgb(88, 28, 135); /* Dark gradients */
+  --color-alternate-accent: rgb(160, 95, 190); /* Alternate accent highlights */
+
+  /* === Status Colors === */
+  --color-error: rgb(239, 68, 68); /* Error or delete states */
+  --color-text-on-dark: rgb(
+    255,
+    255,
+    255
+  ); /* Text on dark backgrounds/buttons */
+  --color-transparent: rgba(0, 0, 0, 0); /* Transparent backgrounds */
+}
+
+html,
+body {
+  margin: 0px;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 40%, #415a77 100%);
+}
+
+// Generic styles
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}

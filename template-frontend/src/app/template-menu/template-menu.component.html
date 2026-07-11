@@ -1,0 +1,15 @@
+<div class="container">
+  <span class="title-content">Select a menu to continue</span>
+  <div class="menu-content">
+    @for (item of templateMenuList; track $index) {
+    <button class="menu-style" (click)="goToMenu(item.path)">
+      <mat-icon class="icon-menu-style"> {{ item.icon }} </mat-icon>
+      {{ item.name }}
+    </button>
+    }
+  </div>
+  <button class="menu-style" (click)="closeSession()">
+    <mat-icon class="icon-menu-style">exit_to_app</mat-icon>
+    Log out
+  </button>
+</div>

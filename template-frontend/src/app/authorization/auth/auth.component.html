@@ -1,0 +1,14 @@
+<div class="container">
+  <mat-card appearance="outlined" class="content">
+    <div class="content-header">
+      <mat-tab-group class="tab-style" [(selectedIndex)]="selectedIndex">
+        <mat-tab label="Sign In"><app-login></app-login></mat-tab>
+        <mat-tab label="Sign Up"
+          ><app-register
+            (registrationCompleted)="selectedIndex = 0"
+          ></app-register
+        ></mat-tab>
+      </mat-tab-group>
+    </div>
+  </mat-card>
+</div>

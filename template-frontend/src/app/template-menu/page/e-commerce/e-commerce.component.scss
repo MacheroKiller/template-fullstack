@@ -1,0 +1,116 @@
+@mixin generic-container($direction: column, $gap: 16px, $padding: 32px) {
+  display: flex;
+  flex-direction: $direction;
+  gap: $gap;
+  padding: $padding;
+}
+
+// Header style
+
+.header-style {
+  @include generic-container($padding: 0);
+  background-color: var(--color-main-background); // #0f172a
+  color: var(--color-text-on-dark);
+  .top-header-style {
+    @include generic-container($direction: row, $padding: 16px 16px 0 16px);
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.25rem;
+  }
+  .sub-header-style {
+    @include generic-container($direction: row, $gap: 32px, $padding: 16px);
+    border-top: var(--color-border-divider) solid 1px; // #334155
+    border-bottom: var(--color-border-divider) solid 1px; // #334155
+    justify-content: center;
+    align-items: center;
+    .sub-btn-style {
+      position: relative;
+      font-size: 1rem;
+      color: var(--color-tertiary-text); // #94a3b8
+      &:hover {
+        color: var(--color-text-on-dark);
+        transition: 0.2s;
+      }
+
+      &::after {
+        content: "";
+        position: absolute;
+        height: 2px;
+        width: 0;
+        background-color: var(--color-alternate-accent);
+        transition: 0.5s;
+      }
+
+      &::after {
+        left: 0;
+        bottom: 0;
+      }
+
+      &:hover::after {
+        width: 100%;
+      }
+    }
+  }
+}
+
+// Search Input
+.search-box {
+  @include generic-container($direction: row, $gap: 8px, $padding: 8px);
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  width: 30%;
+  background-color: var(--color-secondary-background); // #1e293b
+}
+
+.search-input {
+  background-color: var(--color-secondary-background); // #1e293b
+  caret-color: var(--color-tertiary-text); // #94a3b8
+  color: var(--color-text-on-dark);
+  border: none;
+  outline: none;
+  width: 100%;
+  &::placeholder {
+    font-size: 1rem;
+    color: var(--color-tertiary-text); // #94a3b8
+    background-color: var(--color-secondary-background); // #1e293b
+  }
+}
+
+// BODY STYLE
+
+.body-style {
+  @include generic-container($padding: 0, $gap: 0);
+  .top-body-style {
+    @include generic-container();
+    color: var(--color-text-on-dark);
+    background: linear-gradient(
+      var(--color-main-background),
+      var(--color-tertiary-background)
+    );
+    text-align: center;
+    .top-body-btn-style {
+      font-size: 1.5rem;
+      align-self: center;
+      border: 2px solid;
+      color: var(--color-primary-button);
+      padding: 16px;
+
+      &:hover {
+        background-color: var(--color-primary-button);
+        color: var(--color-text-on-dark);
+        transition: 0.5s;
+      }
+    }
+  }
+  .mid-body-style {
+    @include generic-container($direction: row, $gap: 32px);
+    justify-content: center;
+    flex-wrap: wrap;
+    background: linear-gradient(
+      var(--color-tertiary-background),
+      var(--color-tertiary-background),
+      var(--color-main-background)
+    );
+  }
+}
