@@ -1,0 +1,16 @@
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\Auth\config\JwtAuthenticationFilter.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\Auth\config\JwtConfig.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\Auth\config\WebConfig.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\Auth\SecurityConfig.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\controller\AuthController.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\controller\CustomerController.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\controller\TemplateMenuController.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\dto\LoginRequestDTO.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\dto\RegisterRequestDTO.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\model\Customer.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\model\TemplateMenu.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\repository\CustomerRepository.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\repository\TemplateMenuRepository.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\services\AuthService.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\services\TemplateMenuService.java
+C:\Users\STEVA\Documents\Code\template-backend\src\main\java\com\example\template_backend\TemplateBackendApplication.java
